@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "boat",
+  "key": {
+    "E": "minecraft:emerald_block",
+    "B": "#minecraft:boats"
+  },
+  "pattern": [
+    "EEE",
+    "EBE",
+    "   "
+  ],
+  "result": {
+    "id": "emeraldboat:emerald_boat"
+  }
+}

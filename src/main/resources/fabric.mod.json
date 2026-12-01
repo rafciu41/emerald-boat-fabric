@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "emeraldboat",
+  "version": "${version}",
+
+  "name": "Emerald Boat",
+  "description": "Adds a fast Emerald Boat that grants Lure and Luck to the player riding it.",
+  "authors": [
+    "Rafciu4"
+  ],
+
+  "license": "MIT",
+  "icon": "assets/emeraldboat/icon.png",
+  "environment": "*",
+  "mixins": [
+    "emeraldboat.mixins.json"
+  ],
+
+  "entrypoints": {
+    "main": [
+      "com.emeraldboat.fabric.EmeraldBoatFabric"
+    ],
+    "client": [
+      "com.emeraldboat.fabric.client.EmeraldBoatFabricClient"
+    ]
+  },
+
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "fabric-api": "*"
+  }
+}
